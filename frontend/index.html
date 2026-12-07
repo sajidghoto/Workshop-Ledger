@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Workshop Ledger — Inventory Tracker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">⚙</div>
+      <div class="brand-text">
+        <div class="brand-title">Workshop Ledger</div>
+        <div class="brand-sub">Local Inventory Tracker</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <div class="nav-group">
+        <div class="nav-label">Overview</div>
+        <a href="#/dashboard" class="nav-item" data-route="dashboard"><span class="nav-ico">◈</span>Dashboard</a>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-label">Daily Entry</div>
+        <a href="#/bill/new" class="nav-item" data-route="bill/new"><span class="nav-ico">＋</span>New Purchase Bill</a>
+        <a href="#/usage/new" class="nav-item" data-route="usage/new"><span class="nav-ico">↓</span>Record Usage</a>
+        <a href="#/loan/new" class="nav-item" data-route="loan/new"><span class="nav-ico">⇄</span>Lend Items</a>
+        <a href="#/loans" class="nav-item" data-route="loans"><span class="nav-ico">↺</span>Loans &amp; Returns</a>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-label">Reports</div>
+        <a href="#/reports/groups" class="nav-item" data-route="reports/groups"><span class="nav-ico">▤</span>By Group</a>
+        <a href="#/reports/items" class="nav-item" data-route="reports/items"><span class="nav-ico">▥</span>By Item</a>
+        <a href="#/reports/machines" class="nav-item" data-route="reports/machines"><span class="nav-ico">▦</span>By Machine</a>
+        <a href="#/bills" class="nav-item" data-route="bills"><span class="nav-ico">▧</span>Bill History</a>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-label">Setup</div>
+        <a href="#/setup/groups" class="nav-item" data-route="setup/groups"><span class="nav-ico">◆</span>Item Groups</a>
+        <a href="#/setup/items" class="nav-item" data-route="setup/items"><span class="nav-ico">◆</span>Items</a>
+        <a href="#/setup/machines" class="nav-item" data-route="setup/machines"><span class="nav-ico">◆</span>Machines</a>
+        <a href="#/setup/mills" class="nav-item" data-route="setup/mills"><span class="nav-ico">◆</span>Neighboring Mills</a>
+        <a href="#/setup/shops" class="nav-item" data-route="setup/shops"><span class="nav-ico">◆</span>Shops</a>
+      </div>
+    </nav>
+
+    <div class="sidebar-footer">Runs fully offline · data stored locally</div>
+  </aside>
+
+  <main class="content">
+    <div id="view" class="view"></div>
+  </main>
+</div>
+
+<div id="modal-root"></div>
+<div id="toast-root"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
